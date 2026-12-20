@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use BCBlib in your work, please cite it using the metadata below."
+title: "BCBlib"
+version: "0.8.0"
+abstract: >-
+  Python library of the Brain Connectivity and Behaviour lab (BCBlab). This release
+  includes the lesion-features pipeline (bcb-lf-preprocess, bcb-lesion-features), which
+  extracts per-subject lesion and disconnectome damage profiles across a standard set of
+  atlases.
+type: software
+authors:
+  - family-names: Foulon
+    given-names: Chris
+  - family-names: Thiebaut de Schotten
+    given-names: Michel
+repository-code: "https://github.com/chrisfoulon/BCBlib"
+license: BSD-3-Clause
+keywords:
+  - neuroimaging
+  - lesion
+  - disconnectome
+  - stroke
+  - brain atlases
